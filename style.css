@@ -1,0 +1,8 @@
+:root{color-scheme:light dark}
+body{margin:0;font:18px/1.6 Georgia,"Times New Roman",serif;background:#f6f3ec;color:#23211d}
+main{max-width:34em;margin:0 auto;padding:3rem 1.25rem 4rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 1rem}
+h2{font-size:1.2rem;margin:2rem 0 .4rem}
+a{color:#7a3b12}
+li{margin:.3rem 0}
+@media (prefers-color-scheme:dark){body{background:#1b1a18;color:#ece8df}a{color:#e9a878}}
